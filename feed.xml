@@ -3,12 +3,32 @@
     <title>Kristin Braun</title>
     <link href="https://kristinbraun.net/feed.xml" rel="self" />
     <link href="https://kristinbraun.net" />
-    <updated>2026-04-21T10:32:36+02:00</updated>
+    <updated>2026-12-22T17:34:33+01:00</updated>
     <author>
         <name>Kristin Braun</name>
     </author>
     <id>https://kristinbraun.net</id>
 
+    <entry>
+        <title>Submitted: Pricing in Logarithmic Time: The Primal Simplex Method on LP Relaxations of Piecewise Linear MIPs</title>
+        <author>
+            <name>Kristin Braun</name>
+        </author>
+        <link href="https://kristinbraun.net/submitted-modeling-binary-relations-in-piecewise-linear-approximations-3/"/>
+        <id>https://kristinbraun.net/submitted-modeling-binary-relations-in-piecewise-linear-approximations-3/</id>
+
+        <updated>2026-12-22T17:32:46+01:00</updated>
+            <summary>
+                <![CDATA[
+                    Together with Florian Rösel, we submitted our article "Pricing in Logarithmic Time: The Primal Simplex Method on LP Relaxations of Piecewise Linear MIPs". You can&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Together with Florian Rösel, we submitted our article "Pricing in Logarithmic Time: The Primal Simplex Method on LP Relaxations of Piecewise Linear MIPs<em>"</em>. You can find our preprint on <a href="https://optimization-online.org/2026/12/pricing-in-logarithmic-time-the-primal-simplex-method-on-lp-relaxations-of-piecewise-linear-mips/" target="_blank" rel="noopener noreferrer">Optimization Online</a>.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Submitted: Modeling Binary Relations in Piecewise-Linear Approximations</title>
         <author>
